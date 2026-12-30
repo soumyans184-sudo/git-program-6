@@ -1,5 +1,3 @@
+enter name:enter name
 password:enter your password
 login successfull
-password:enter your password
-login successfull
-login feature upadated
